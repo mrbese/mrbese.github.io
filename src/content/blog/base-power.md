@@ -7,6 +7,8 @@ tags: ["research", "energy"]
 featured: true
 ---
 
+*First published on LinkedIn, February 20, 2026. Updated May 1, 2026.*
+
 > **This research led to [WattShed](https://wattshed.co)'s program for data centers.**
 
 ## What I learned about Base Power
