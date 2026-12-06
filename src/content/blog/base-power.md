@@ -1,6 +1,6 @@
 ---
 title: "What I Learned About Base Power."
-date: 2026-05-01
+date: 2026-02-20
 readTime: 12 min
 description: "Sixty-plus hours of primary source research across ERCOT filings, Potomac Economics, Modo Energy, IRS guidance, and Base Power's own spec pages."
 tags: ["research", "energy"]
