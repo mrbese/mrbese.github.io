@@ -15,11 +15,11 @@ export const projects: Project[] = [
   {
     name: 'WattShed',
     tagline: 'Energy Software for Data Centers, Homeowners and Energy Auditors',
-    year: '2026',
+    year: '2025',
     // Repo is private; the link points at the live app, wattshed.co.
     repoUrl: 'https://wattshed.co',
     description:
-      'Energy software for three audiences: WattShed Home for homeowners, WattWalk (in TestFlight) for commercial energy auditors, and for data centers, software that creates, verifies and pays household efficiency rebates. A public, no-login program designer covers all 50 states and DC, vision AI audits each home from video, and a deterministic engine prices every rebate, so the model never decides the money. 30 of its 40 modules run as public tools, with an MCP server over the pricing engine.',
+      'Energy software for three audiences: WattShed Home for homeowners, WattWalk for commercial energy auditors (open-source edition on public TestFlight), and for data centers, software that prices and verifies household efficiency rebates and issues the payment instructions. A public, no-login program designer covers all 50 states and DC, vision AI audits each home from video, and a deterministic engine prices every rebate, so the model never decides the money. 30 of its 40 modules run as public tools, with an MCP server over the pricing engine.',
     stack: ['Next.js 16', 'React 19', 'Firebase', 'OpenAI vision', 'Deterministic qualification engine'],
     home: true,
   },
@@ -29,7 +29,7 @@ export const projects: Project[] = [
     year: '2026',
     repoUrl: 'https://wattshed.co/case-study/hancock-county',
     description:
-      'A 482 MW data center contract in Kentucky, priced term by term from public filings. One finding: at least $9.7M billed for power not yet drawn.',
+      'A 482 MW data center contract in Kentucky, priced term by term from public filings. One finding: on an assumed nine-month ramp, at least $9.7M of demand and transmission charges billed on capacity not yet used.',
     stack: [],
     home: true,
   },
@@ -39,7 +39,7 @@ export const projects: Project[] = [
     year: '2026',
     repoUrl: 'https://wattshed.co/case-study/wythe-county',
     description:
-      "What $10M of free home upgrades near a 210 MW campus would cost under Virginia's capacity credit law. $5.6M over 14 years in the base case.",
+      "What a $10M home-upgrade and battery program near a ~210 MW campus would cost if Virginia's capacity credit law credits it 1-for-1. $5.6M net cost over 14 years in the base case.",
     stack: [],
     home: true,
   },
@@ -60,7 +60,7 @@ export const projects: Project[] = [
     year: '2026',
     repoUrl: 'https://github.com/mrbese/PowerUp',
     description:
-      'Built in a team of four at the InnovateLA Dual-Use Hackathon (USC, October 2026) on the Base Power track; poster presentation on demo day. I owned the energy design: homes that go dark only because their feeder runs through fire country run as one opt-in island behind an existing SCE switch, with a wildfire-shutoff dispatcher replayed on the real October 2026 Malibu shutoff and a guard that checks every order to the fleet.',
+      'Built in a team of four at the InnovateLA Dual-Use Hackathon (USC, October 2026) on the Base Power track; poster presentation on demo day. I owned the energy design: homes that go dark only because their feeder runs through fire country run as one opt-in island behind an existing SCE switch. The build adds a wildfire-shutoff dispatcher replayed on the real October 2026 Malibu shutoff and a guard that checks every order to the fleet.',
     stack: ['JavaScript', 'SCE, CEC and CAISO data', 'ArcGIS open data', 'Dynamic programming dispatch'],
   },
   {

@@ -7,7 +7,7 @@ tags: ["research", "energy"]
 featured: true
 ---
 
-> **This research led me to found [wattshed.co](https://wattshed.co).**
+> **This research led to [WattShed](https://wattshed.co)'s program for data centers.**
 
 ## What I learned about Base Power
 

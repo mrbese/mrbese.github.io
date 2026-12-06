@@ -1,6 +1,6 @@
 // Public resume, rendered at /resume, with /Omer-Bese-Resume.pdf as the download.
 // The page text follows the public resume of 2026-11-10, with the home app merged into WattShed as WattShed Home on 2026-11-23.
-// The PDF is the current general resume without phone or email (career-data output/public-cv/v007, 2026-11-23).
+// The PDF is the current general resume without phone or email (career-data output/public-cv/v008, 2026-12-06).
 // The two carry the same jobs, dates and figures; the PDF's wording is newer. A fact changed here must be changed
 // in the PDF too, and the reverse.
 
@@ -22,7 +22,7 @@ export interface ResumeItem {
 }
 
 export const summary =
-  'Energy systems engineer and founder. Work from the primary text: read the tariff, power contract or statute, find the clause that decides the cost, and build the tool that prices it. Most recent: an independent case study of the power contract for the Hawesville, Kentucky campus Anthropic has leased, built with Claude from public filings. Started on contractor-side LADWP rebate projects, then co-launched an industrial energy-audit program at the Istanbul Chamber of Industry. Built WattShed independently; now looking to do this work inside a team.';
+  'Energy systems engineer and founder. Work from the primary text: read the tariff, power contract or statute, find the clause that decides the cost, and build the tool that prices it. Most recent: three independent case studies from public filings on what power contracts and large-load tariffs cost data center campuses in Virginia, Texas and Kentucky, and Lens, the national location model behind them. Started on contractor-side LADWP rebate projects, then co-launched an industrial energy-audit program at the Istanbul Chamber of Industry. Built WattShed independently; now looking to do this work inside a team.';
 
 export const jobs: ResumeJob[] = [
   {
@@ -31,14 +31,14 @@ export const jobs: ResumeJob[] = [
     period: 'June 2025 to present',
     location: 'Los Angeles',
     link: { label: 'wattshed.co', href: 'https://wattshed.co' },
-    intro: ['Energy software for three audiences: a rebate-program platform and published case studies for data centers, WattShed Home for homeowners (a home energy management app on the App Store), and WattWalk for commercial energy auditors (in TestFlight).'],
+    intro: ['Energy software for three audiences: a rebate-program platform and published case studies for data centers, WattShed Home for homeowners (a home energy management app on the App Store), and WattWalk for commercial energy auditors (open-source edition on public TestFlight and live at judge.wattwalk.co).'],
     points: [
-      'Published the Hawesville power contract case study (wattshed.co/case-study/hancock-county), an independent reading of the power contract for the 482 MW Hawesville, Kentucky campus that TeraWulf is building and Anthropic has leased, from public filings (Kentucky PSC case 2026-00115): a live model and a 2-page memo. The billing floor starts once a 30-minute peak passes 50 MW, or at a completion notice if earlier, so on an assumed nine-month ramp the campus is billed at least $9.7M for power not yet drawn, plus $0.97M for each further month of ramp.',
-      "Built Lens (wattshed.co/lens), the model behind the study, as an MCP server. Claude prices any term live, pulls one power assumptions sheet (when power arrives, how much, how reliable, at what cost) and reads the stakeholder record: 10 parties including the PSC and the Attorney General, 10 deciding dates including MISO's answer to FERC's large-load show-cause order (EL26-70) and Kentucky's 2027 session (a possible HB 593 successor), each graded by source, and 7 unknowns.",
+      'Published the Hawesville power contract case study (wattshed.co/case-study/hancock-county), an independent reading of the power contract for the 482 MW Hawesville, Kentucky campus that TeraWulf is building and Anthropic has leased, from public filings (Kentucky PSC case 2026-00115): a live model and a 2-page memo. The six-year billing floor starts the first of the month after a 30-minute peak above 50 MW, or after a completion notice if earlier, so on an assumed nine-month ramp the campus is billed at least $9.7M of demand and transmission charges on capacity not yet used, plus $0.97M for each further month of ramp.',
+      "Built Lens (wattshed.co/lens; free MCP access with no login at wattshed.co/plugin), a data center location model for all 3,143 US counties and the shared model behind all three studies, run as a web workbench and a 21-tool public read-only MCP connector for Claude. For Hawesville it holds a power assumptions sheet and the stakeholder record: 10 parties including the PSC and the Attorney General, 10 deciding dates, and 7 open questions, each graded by source.",
       "Also priced in the study (modeled): the capacity charge sits outside the floor and is set on a seasonal peak the campus names by each 1 October, so naming a summer peak 10% lower and holding to it takes about $2.1M a year off the capacity charge. The campus buys MISO energy at the hourly price, and gas set MISO's system-wide price in 63% of intervals in 2024, so each $1 per MMBtu adds about $17M a year to its power bill.",
-      "Ratepayer test in the study, on a $10M household program (734 homes): about $169K a year is shifted to other Big Rivers customers if the credit is valued at Virginia's assumed $120 per kW-year; nothing is shifted if it is set at what the grid avoids.",
-      "Wrote the Wythe County, Virginia case study (wattshed.co/case-study/wythe-county) in four days, in a market not worked in before: from Appalachian Power's Tariff 28, the SCC's large-load order and Va. Code 56-596.7, priced a $10M home upgrade and battery program near Fluidstack's campus at $5.1M to $8.5M net over 14 years, depending on the credit rule, and named the three terms in Appalachian Power's January 2027 filing that move the net cost most.",
-      'Built the program runtime, live in production: funders set terms, households apply, contractors document the work, reviewers clear it, funders pay on verified results. About 2,000 unit tests.',
+      "Ratepayer test in the study, on a $10M household program (734 homes): about $169K a year is shifted to other Big Rivers customers if a $120 per kW-year credit comes off billed demand; nothing is shifted at the ~$43 the grid avoids, or off metered demand under the 482 MW floor.",
+      "Wrote the Wythe County, Virginia case study (wattshed.co/case-study/wythe-county) in four days, in a market not worked in before: from Appalachian Power's Tariff 28, the SCC's large-load order and Va. Code 56-596.7, priced a $10M home-upgrade and battery program near Fluidstack's campus, assuming 1-for-1 credits under Va. Code 56-596.7, at a $5.6M net cost over 14 years in the base case ($3.7M to $8.5M across battery sizes and credit rules, $8.5M with no credit), and named three terms to request in Appalachian Power's January 15, 2027 filing.",
+      'Built and validated the program runtime end to end on production with test accounts (October 2026): funders set locked, versioned terms, households apply, contractors document the work, reviewers clear it, and payments reconcile to outside transfers (the platform never holds funds). About 2,000 unit tests.',
       'WattShed Home (wattshed.co/home), the first product (started June 2025): native iOS home energy management app, live on the App Store since October 2026. Its home energy audit uses LiDAR room scanning (ARKit, RoomPlan), simplified Manual J room load estimates with ASHRAE window solar-gain factors, HVAC nameplate OCR, and upgrade recommendations with payback periods.',
       "WattShed Home reads utility bills (demand charges, rate tiers), compares the utility's tariffs on a year of the home's usage, and matches the home to paid demand response and VPP programs.",
       "Built peak shaving in WattShed Home (in beta and free during the beta): the app writes a short list of automations into the household's own Apple Home (HomeKit), timed to the plan's peak hours, and the home hub runs them with the app closed, with no account and no server. Home Assistant is a second route. The peak-shaving controller is a deterministic state machine: it projects each billing interval's final demand and sheds the fewest loads in priority order (EV charging, water heater, HVAC setback).",
@@ -72,7 +72,7 @@ export const jobs: ResumeJob[] = [
     period: 'April 2019 to November 2019',
     location: 'Ankara, Turkey',
     points: [
-      'Oversaw FDA-clearance work for a battery-powered IoT medical device, coordinating hardware engineering, regulatory and sales; the company obtained clearance during the role. Opened its Amazon UK and EU stores in a restricted medical-device category in three months (usually ten).',
+      'Coordinated FDA submission preparation for a battery-powered IoT medical device across hardware engineering, regulatory and sales. Opened its Amazon UK and EU stores in a restricted medical-device category in three months (usually ten).',
     ],
   },
   {
@@ -90,7 +90,7 @@ export const jobs: ResumeJob[] = [
     period: 'November 2016 to November 2017',
     location: 'Los Angeles',
     points: [
-      "Worked at a small contractor on LADWP's preferred list for the Commercial Lighting Incentive Program. Ran rebate projects from application and LADWP pre-inspection to the post-installation audit before LADWP released funds, several at once over four-to-six-month cycles, at sites from small garages to the Four Seasons.",
+      "Worked at a contractor on LADWP's preferred list for the Commercial Lighting Incentive Program. Delivered 27 rebate projects (about 92 kW of lighting load removed, about $149,000 in rebates) from application and LADWP pre-inspection to the post-installation audit, several at once over four-to-six-month cycles, at sites from small garages to the Radisson Hotel at USC and the Jonathan Club. All 27 passed LADWP's audits and were paid in full.",
       "Counted existing bulbs one by one for the audits, to Title 24 and ASHRAE standards. Most clients saw at least a 30% cut in lighting energy use. Replaced about half of the Jonathan Club's bulbs personally when crews were short-staffed.",
     ],
   },
@@ -116,7 +116,7 @@ export const projects: ResumeItem[] = [
 export const publications = [
   { title: 'Geothermal Is in "Heat", and this time, buyer is moving in', date: '08.26', href: '/writing/geothermal-heat/' },
   { title: 'Current War II: Tesla vs Edison', date: '07.26', href: '/writing/war-of-the-currents/' },
-  { title: 'What I Learned About Base Power', date: '05.26', href: '/writing/base-power/' },
+  { title: 'What I Learned About Base Power', date: '02.26', href: '/writing/base-power/' },
   { title: 'Pila Energy: The Permissionless Insight, Not the Battery', date: '05.26', href: '/writing/pila-energy/' },
 ];
 
@@ -125,13 +125,13 @@ export const education = [
     org: 'Columbia University',
     role: 'M.S. Sustainability Management',
     period: '2015 to 2016',
-    note: 'Coursework in Energy Markets and Innovation and Solar Project Development. WWF capstone: all nine teammates rejected the UHT-milk proposal at first; after weeks of added evidence, WWF selected it for implementation.',
+    note: 'Coursework in Energy Markets and Innovation and Solar Project Development. WWF capstone: proposed UHT milk to cut cold-chain emissions and built the evidence case to win over an initially skeptical 9-person team; WWF selected it for implementation.',
   },
   {
     org: 'Istanbul Bilgi University',
     role: 'B.S. Energy Systems Engineering',
     period: '2010 to 2014',
-    note: "Geothermal thesis on the Seferihisar field. The well data was private and even the local government did not hold it; tracked down Ormat's regional director, who handed it over with permission to publish, and sized a hypothetical 2 MW plant on it. Attended the Stanford Geothermal Workshop.",
+    note: "Geothermal thesis on the Seferihisar field. The well data was private and even the local government did not hold it; tracked down Ormat Technologies' regional manager, who handed it over with permission to publish, and modeled a 2 MW plant on it, with feasibility and payback. Attended the Stanford Geothermal Workshop.",
   },
 ];
 
@@ -139,6 +139,6 @@ export const community =
   'Hustle Fund Angel Squad member since 2021. On Deck founder fellowship (ODF17, 2023). Hosts seated dinners for 12 to 14 people from different parts of life.';
 
 export const skills = [
-  { label: 'Building with AI agents', text: 'Claude Code, Codex and Cursor, with agent-written test suites and cross-model reviews (Claude and Codex); deterministic engines and MCP servers.' },
+  { label: 'Building with AI agents', text: 'Claude Code, Codex and Cursor, used to specify, architect, verify and ship production web, mobile and cloud software; deterministic engines and MCP servers.' },
   { label: 'Energy markets and programs', text: 'MISO and Kentucky (Hawesville), PJM and Virginia (Wythe), ERCOT (Base Power essay), CAISO and SCE data (PowerUP), LADWP rebate programs.' },
 ];

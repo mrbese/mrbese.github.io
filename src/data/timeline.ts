@@ -29,7 +29,7 @@ export const career: Entry[] = [
     role: 'Founder',
     period: '2025 - Present',
     location: 'Los Angeles',
-    note: 'Energy software for three audiences. For data centers, software that creates, verifies and pays household efficiency rebates, with case studies from public filings. For homeowners, WattShed Home, a home energy management app on the App Store since October 2026, with peak shaving in beta. For commercial energy auditors, WattWalk, in TestFlight.',
+    note: 'Energy software for three audiences. For data centers, software that prices and verifies household efficiency rebates and issues the payment instructions, with case studies from public filings. For homeowners, WattShed Home, a home energy management app on the App Store since October 2026, with peak shaving in beta. For commercial energy auditors, WattWalk, with an open-source edition on public TestFlight.',
   },
   {
     org: 'Bonjuur',
@@ -50,14 +50,14 @@ export const career: Entry[] = [
     role: 'Business Developer',
     period: '2019',
     location: 'Ankara',
-    note: 'Medical IoT. Oversaw the FDA clearance process and the Amazon UK and EU launch, coordinating hardware, regulatory, and commercial teams.',
+    note: 'Medical IoT. Launched the Amazon UK and EU stores in a restricted medical-device category and coordinated FDA submission preparation across hardware, regulatory, and commercial teams.',
   },
   {
     org: 'Istanbul Chamber of Industry',
     role: 'Associate Specialist, Energy & Environment',
     period: '2018 - 2019',
     location: 'Istanbul',
-    note: 'Managed the development and launch of a program supplying industrial measurement devices to students for factory energy-efficiency analyses, and supervised its first audit. Learned that bureaucracy takes a full year to launch a basic program.',
+    note: 'Co-developed and launched a program supplying industrial measurement devices to students for factory energy-efficiency analyses, and supervised its first audit. Learned that bureaucracy takes a full year to launch a basic program.',
   },
   {
     org: 'Nularis',
